@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Enhe Liu's personal page and lab notes for CSI205TC.">
+  <meta name="theme-color" content="#fbfaf7">
+  <title>Enhe.Liu</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="profile.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead layout" id="home">
+    <span class="module-code">CSI205TC</span>
+    <nav aria-label="Main navigation">
+      <a href="#lab-notes">Lab notes</a>
+      <a href="#about-site">About this site</a>
+    </nav>
+  </header>
+
+  <main class="layout" id="main" tabindex="-1">
+    <section class="intro" aria-labelledby="name">
+      <h1 id="name" data-profile-name>Enhe.Liu</h1>
+      <p class="course-name">Networking and Distributed Computing</p>
+      <p data-profile-introduction>I put this page together for my coursework. Here are two experiments I ran and what I found.</p>
+      <p class="profile-link"><a id="github-link" href="https://github.com/Raid-Leh">My GitHub profile</a></p>
+    </section>
+
+    <section class="section" id="lab-notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">Lab notes</h2>
+
+      <article>
+        <h3>Streaming video over TCP and UDP</h3>
+        <p>I streamed the same clip over TCP and UDP on my Windows computer. In Wireshark, I found the TCP handshake and checked how the acknowledgement number changed after a data packet. In my second UDP run, the receiver decoded all 400 frames.</p>
+      </article>
+
+      <article>
+        <h3>Counting words in Python</h3>
+        <p>I ran a small word count using Python. The program made one pair per word, grouped the pairs by word, and added up the counts. My sample contained 10 words in total and 8 distinct words. The words <code>hello</code> and <code>network</code> appeared twice each.</p>
+      </article>
+    </section>
+
+    <section class="section site-note" id="about-site" aria-labelledby="site-title">
+      <h2 id="site-title">About this site</h2>
+      <p data-profile-about>This is my GitHub Pages project for CSI205TC. It uses HTML, CSS and a small JavaScript file for the profile details.</p>
+    </section>
+  </main>
+</body>
+</html>

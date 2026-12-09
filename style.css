@@ -1,0 +1,144 @@
+:root {
+  color-scheme: light;
+  --paper: #fbfaf7;
+  --ink: #1f2f34;
+  --muted: #4d5b60;
+  --link: #245b4f;
+  --rule: #d7ddd8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.7 system-ui, "Segoe UI", sans-serif;
+}
+
+.layout {
+  width: min(42rem, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+.masthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.module-code,
+nav {
+  font-size: 0.9rem;
+}
+
+.module-code {
+  font-weight: 650;
+  color: var(--muted);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.19em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible,
+main:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--paper);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.intro {
+  padding-block: 3rem 2.25rem;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(2.85rem, 8vw, 4rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.course-name {
+  margin: 0.65rem 0 0.9rem;
+  color: var(--muted);
+}
+
+.profile-link {
+  margin-top: 0.5rem;
+}
+
+.section {
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--rule);
+}
+
+h2 {
+  margin-bottom: 1rem;
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
+h3 {
+  margin-bottom: 0.25rem;
+  font-size: 1rem;
+}
+
+article + article {
+  margin-top: 1.4rem;
+}
+
+code {
+  font-size: 0.94em;
+}
+
+.site-note {
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 480px) {
+  .layout {
+    width: calc(100% - 2rem);
+  }
+
+  .intro {
+    padding-block: 2.35rem 1.75rem;
+  }
+}
